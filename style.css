@@ -474,10 +474,14 @@ footer {
     padding: 16px 24px; 
     box-sizing: border-box;
     width: 100%;
+
+    
 }
 
 footer a {
     margin-left: 16px;
+    text-decoration: none;
+    color: var(---dark);
 }
   
     
